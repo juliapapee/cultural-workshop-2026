@@ -10,7 +10,7 @@ const Layout = () => (
 
 export const router = createBrowserRouter([
   {
-    path: "/",
+    path: "/app",
     Component: Layout,
     children: [
       { index: true, Component: Departure },
