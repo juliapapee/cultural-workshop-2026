@@ -34,7 +34,7 @@ export function Squad() {
 
   useEffect(() => {
     if (!destination) {
-      navigate('/');
+      navigate('/app');
     }
   }, [destination, navigate]);
 
@@ -72,7 +72,7 @@ export function Squad() {
     }
     
     setTimeout(() => {
-      navigate('/expedition');
+      navigate('/app/expedition');
     }, 1500);
   };
 

@@ -44,7 +44,7 @@ export function Departure() {
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter' && input.trim()) {
       setDestination(input.trim());
-      navigate('/squad');
+      navigate('/app/squad');
     }
   };
 
@@ -186,7 +186,7 @@ export function Departure() {
                 animate={{ opacity: 1 }}
                 onClick={() => {
                   setDestination(input.trim());
-                  navigate('/squad');
+                  navigate('/app/squad');
                 }}
                 className="mt-12 bg-white text-[#222222] px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg active:scale-95"
               >

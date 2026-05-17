@@ -12,7 +12,7 @@ export function Conclusion() {
 
   const handleRestart = () => {
     resetWorkshop();
-    navigate('/');
+    navigate('/app');
   };
 
   return (

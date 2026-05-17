@@ -65,7 +65,7 @@ export function Board() {
 
   useEffect(() => {
     if (squad.length === 0) {
-      navigate('/');
+      navigate('/app');
     }
   }, [squad, navigate]);
 
@@ -409,7 +409,7 @@ export function Board() {
           >
             {unlockedPhases >= 2 && (
               <button
-                onClick={() => navigate('/conclusion')}
+                onClick={() => navigate('/app/conclusion')}
                 className="bg-[#008737] text-white px-8 py-4 rounded-full font-semibold shadow-[0_8px_20px_rgba(0,135,55,0.3)] hover:scale-105 transition-transform flex items-center gap-3"
               >
                 Finish Expedition
@@ -437,7 +437,7 @@ export function Board() {
             className="fixed bottom-12 right-12 z-40"
           >
             <button
-              onClick={() => navigate('/conclusion')}
+              onClick={() => navigate('/app/conclusion')}
               className="bg-[#008737] text-white px-8 py-4 rounded-full font-semibold shadow-[0_8px_20px_rgba(0,135,55,0.3)] hover:scale-105 transition-transform flex items-center gap-3"
             >
               Finish Expedition
@@ -483,7 +483,7 @@ export function Board() {
               </p>
               <div className="flex flex-col gap-3">
                 <button
-                  onClick={() => navigate('/conclusion')}
+                  onClick={() => navigate('/app/conclusion')}
                   className="w-full bg-[#008737] text-white py-3 rounded-full font-semibold hover:bg-[#00a343] transition-colors shadow-md"
                 >
                   Finish Expedition
